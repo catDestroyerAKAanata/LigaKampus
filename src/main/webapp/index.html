@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liga-Kampus Storyboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="sidebar">
+        <div class="logo">LIGA-KAMPUS</div>
+        <ul>
+            <li><a href="#login">Login Page</a></li>
+            <li><a href="#dashboard">Main Dashboard</a></li>
+            <li><a href="#standings">League Table</a></li>
+            <li><a href="#admin">Admin Update</a></li>
+            <li><a href="#manager">Team Management</a></li>
+        </ul>
+    </nav>
+
+    <main class="content">
+        <section id="login" class="screen">
+            <div class="screen-header">1. Login Page (All Roles)</div>
+            <div class="mockup-phone">
+                <div class="login-box">
+                    <h2>Welcome to Liga-Kampus</h2>
+                    <p>Enter Student or Staff ID</p>
+                    <input type="text" placeholder="2024XXXXXX">
+                    <input type="password" placeholder="Password">
+                    <button class="btn">Login</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="dashboard" class="screen">
+            <div class="screen-header">2. Main Dashboard (Student View)</div>
+            <div class="mockup-phone">
+                <div class="live-ticker">LIVE: FSKM 2 - 1 FPA</div>
+                <h3>Upcoming Matches</h3>
+                <div class="match-card">
+                    <span class="date">15 May, 5:00 PM</span>
+                    <div class="teams">Law vs Architecture</div>
+                </div>
+                <div class="top-scorer-mini">
+                    <h4>Top Scorer</h4>
+                    <p>⚽ Ahmad (FSKM) - 8 Goals</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="standings" class="screen">
+            <div class="screen-header">3. League Table (Standings)</div>
+            <div class="mockup-phone">
+                <table class="league-table">
+                    <thead>
+                        <tr><th>POS</th><th>TEAM</th><th>GD</th><th>PTS</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>1</td><td>FSKM</td><td>+12</td><td>15</td></tr>
+                        <tr><td>2</td><td>FPA</td><td>+5</td><td>12</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="admin" class="screen">
+            <div class="screen-header">4. Admin Update (Manage League)</div>
+            <div class="mockup-phone">
+                <h3>Update Match Score</h3>
+                <div class="form-group">
+                    <label>Home (FSKM)</label> <input type="number" value="0">
+                    <label>Away (FPA)</label> <input type="number" value="0">
+                    <button class="btn-admin">Post Result</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="manager" class="screen">
+            <div class="screen-header">5. Team Management (Team Manager)</div>
+            <div class="mockup-phone">
+                <h3>Register Player</h3>
+                <input type="text" placeholder="Player Name">
+                <input type="text" placeholder="Jersey Number">
+                <button class="btn-manager">Add to Squad</button>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>
